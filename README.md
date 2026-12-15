@@ -1,13 +1,26 @@
 Love Patel
 
-AI/ML Engineering | Cloud & DevOps | Software Development
+AI/ML Engineer | Cloud & DevOps | Software Developer
 
 Welcome to my professional resume repository.
+
+Resume
+
+📄 "View My Resume (PDF)" (Love_Patel_Resume.pdf)
+
+Professional Profiles
 
 - LinkedIn: https://www.linkedin.com/in/love-patel-
 - GitHub: https://github.com/itslovepatel
 - Email: lovepatelforwork@gmail.com
 
-Resume
+Core Skills
 
-"View / Download My Resume" (Love_Patel_Resume.pdf)
+- Programming: Python, C/C++, JavaScript, TypeScript, SQL
+- AI/ML: Machine Learning, NLP, Computer Vision
+- Cloud & DevOps: AWS, Docker, Linux, CI/CD
+- Frameworks: React, Next.js, FastAPI, Flask, Node.js
+
+---
+
+For professional opportunities, collaborations, or recruitment inquiries, feel free to connect with me.
