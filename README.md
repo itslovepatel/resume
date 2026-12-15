@@ -1,2 +1,13 @@
-# resume
-Professional resume of Love Patel | AI/ML Engineering, Cloud &amp; DevOps
+Love Patel
+
+AI/ML Engineering | Cloud & DevOps | Software Development
+
+Welcome to my professional resume repository.
+
+- LinkedIn: https://www.linkedin.com/in/lovepatel
+- GitHub: https://github.com/itslovepatel
+- Email: lovepatelforwork@gmail.com
+
+Resume
+
+"View / Download My Resume" (Love_Patel_Resume.pdf)
