@@ -6,7 +6,7 @@ Welcome to my professional resume repository.
 
 Resume
 
-📄 "View My Resume (PDF)" (Love_Patel_Resume.pdf)
+📄 "View My Resume (PDF)" ([Love_Patel_Resume.pdf](https://github.com/itslovepatel/resume/blob/main/Love_Patel_Resume.pdf))
 
 Professional Profiles
 
