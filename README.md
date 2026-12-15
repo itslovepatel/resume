@@ -4,7 +4,7 @@ AI/ML Engineering | Cloud & DevOps | Software Development
 
 Welcome to my professional resume repository.
 
-- LinkedIn: https://www.linkedin.com/in/lovepatel
+- LinkedIn: https://www.linkedin.com/in/love-patel-
 - GitHub: https://github.com/itslovepatel
 - Email: lovepatelforwork@gmail.com
 
